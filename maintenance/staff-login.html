@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maintenance Head Login - ParkCare</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="auth-page">
+
+    <div class="auth-container">
+        <div class="auth-card">
+
+            <div class="auth-logo">🌳 ParkCare</div>
+
+            <h2>Maintenance Head Login</h2>
+            <p>Welcome! Login to manage park complaints.</p>
+
+            <form id="staffLoginForm">
+
+                <div class="form-group">
+                    <label for="staffId">Login ID</label>
+                    <input
+                        type="text"
+                        id="staffId"
+                        placeholder="Enter Login ID"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="staffPassword">Password</label>
+                    <input
+                        type="password"
+                        id="staffPassword"
+                        placeholder="Enter Password"
+                        required>
+                </div>
+
+                <button type="submit" class="auth-button">
+                    Login
+                </button>
+
+                <p id="staffMessage"></p>
+
+            </form>
+
+            <p class="switch-text">
+                <a href="../index.html">Back to Home</a>
+            </p>
+
+        </div>
+    </div>
+
+    <script src="../script.js"></script>
+
+</body>
+</html>

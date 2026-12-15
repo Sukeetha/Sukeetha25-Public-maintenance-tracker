@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Login | ParkCare</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="auth-page">
+
+    <div class="auth-container">
+
+        <a href="../index.html" class="back-home">← Back to Home</a>
+
+        <div class="auth-card">
+
+            <div class="auth-logo">🌿</div>
+
+            <h1 id="formTitle">Welcome Back!</h1>
+
+            <p id="formSubtitle">
+                Login to your ParkCare account
+            </p>
+
+            <form id="authForm">
+
+                <div id="nameGroup" class="form-group hidden">
+                    <label>Full Name</label>
+                    <input type="text" id="name"
+                           placeholder="Enter your name">
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" id="email"
+                           placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="password"
+                           placeholder="Enter your password"
+                           minlength="8" required>
+                </div>
+
+                <div id="confirmGroup" class="form-group hidden">
+                    <label>Confirm Password</label>
+                    <input type="password" id="confirmPassword"
+                           placeholder="Confirm your password">
+                </div>
+
+                <button type="submit" class="auth-button"
+                        id="submitButton">
+                    Login
+                </button>
+
+                <p id="message" class="auth-message"
+                   aria-live="polite"></p>
+
+            </form>
+
+            <p class="switch-text" id="switchText">
+                Don't have an account?
+                <button type="button" id="switchButton">
+                    Create Account
+                </button>
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="../script.js"></script>
+
+</body>
+</html>

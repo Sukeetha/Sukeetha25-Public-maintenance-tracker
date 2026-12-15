@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard | ParkCare</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="dashboard-page">
+
+    <nav class="navbar">
+        <div class="logo">🌿 ParkCare</div>
+        <button class="logout-btn" id="logoutButton">Logout ↗</button>
+    </nav>
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+            <span class="tag">USER DASHBOARD</span>
+            <h1>Hello, <span id="userName">User</span>! 👋</h1>
+            <p>Welcome to ParkCare. Let's keep our public parks clean and green.</p>
+        </section>
+
+        <section class="dashboard-stats">
+
+            <div class="stat-card">
+                <span>📝</span>
+                <h2 id="totalCount">0</h2>
+                <p>Total Complaints</p>
+            </div>
+
+            <div class="stat-card">
+                <span>⏳</span>
+                <h2 id="progressCount">0</h2>
+                <p>In Progress</p>
+            </div>
+
+            <div class="stat-card">
+                <span>✅</span>
+                <h2 id="resolvedCount">0</h2>
+                <p>Resolved</p>
+            </div>
+
+        </section>
+
+        <section class="complaint-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="tag">NEW REQUEST</span>
+                    <h2>Report a Park Problem</h2>
+                </div>
+                <span class="heading-icon">🌳</span>
+            </div>
+
+            <form id="complaintForm">
+
+                <div class="form-group">
+                    <label>Your Name</label>
+                    <input type="text" id="complaintName" required
+                           placeholder="Enter your name">
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" id="complaintEmail" readonly>
+                </div>
+
+                <div class="form-group">
+                    <label>Select Public Park</label>
+                    <select id="parkName" required>
+                        <option value="">Choose a park</option>
+                        <option value="Central Public Park">Central Public Park</option>
+                        <option value="City Garden">City Garden</option>
+                        <option value="Children's Park">Children's Park</option>
+                        <option value="Community Park">Community Park</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Complaint Title</label>
+                    <input type="text" id="complaintTitle" required
+                           placeholder="Example: Damaged park bench">
+                </div>
+
+                <div class="form-group">
+                    <label>Description of Problem</label>
+                    <textarea id="complaintDescription" rows="5"
+                        required placeholder="Explain the problem in detail..."></textarea>
+                </div>
+                <!-- Optional Photo Upload -->
+
+    <div class="form-group">
+        <label for="complaintPhoto">
+            Upload Photo (if applicable)
+        </label>
+
+        <input
+            type="file"
+            id="complaintPhoto"
+            accept="image/png, image/jpeg, image/jpg"
+        >
+
+        <small>You may upload a photo of the park problem.</small>
+    </div>
+                <button type="submit" class="auth-button">
+                    Submit Complaint →
+                </button>
+
+                <p id="complaintMessage" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+        <section class="my-complaints">
+
+            <span class="tag">YOUR REQUESTS</span>
+            <h2>My Complaints</h2>
+
+            <div id="complaintList">
+                <p>No complaints submitted yet.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 ParkCare | Cleaner Parks, Better Communities 🌿</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../supabase.js"></script>
+    <script src="../script.js"></script>
+
+</body>
+</html>

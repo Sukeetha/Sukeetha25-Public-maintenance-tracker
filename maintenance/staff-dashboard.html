@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maintenance Dashboard - ParkCare</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body class="dashboard-page">
+
+    <nav class="dashboard-nav">
+        <h2>🌳 ParkCare</h2>
+        <button id="staffLogoutButton" class="logout-btn">
+            Logout
+        </button>
+    </nav>
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+            <h1>Maintenance Head Dashboard</h1>
+            <p>View complaints and update maintenance progress.</p>
+        </section>
+
+        <section class="complaint-section">
+            <h2>All Park Complaints</h2>
+
+            <div id="staffComplaintList">
+                Loading complaints...
+            </div>
+        </section>
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../supabase.js"></script>
+    <script src="../script.js"></script>
+</body>
+</html>
